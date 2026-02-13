@@ -7,16 +7,16 @@ Wants=network-online.target
 Type=simple
 User=codexwa
 Group=codexwa
-WorkingDirectory=/opt/codexwa
-EnvironmentFile=/opt/codexwa/.env
-ExecStart=/usr/bin/env node /opt/codexwa/src/index.js
+WorkingDirectory=/path/to/codexwa
+EnvironmentFile=/path/to/codexwa/.env
+ExecStart=/usr/bin/env node /path/to/codexwa/src/index.js
 Restart=always
 RestartSec=3
 TimeoutStopSec=20
 NoNewPrivileges=true
 PrivateTmp=true
 ProtectHome=read-only
-ReadWritePaths=/opt/codexwa /var/lib/codexwa
+ReadWritePaths=/path/to/codexwa /path/to/codexwa-data
 
 [Install]
 WantedBy=multi-user.target

@@ -8,7 +8,7 @@ WhatsApp (`Message yourself`) till Codex CLI.
 - Kommandon: `/s`, `/n`, `/p`, `/a`, `/r`.
 - En körning i taget (ingen kö).
 - Timeout per jobb (default `1200s`).
-- Persistens i `CODEXWA_DATA_DIR` (default `/var/lib/codexwa`):
+- Persistens i `CODEXWA_DATA_DIR`:
   - `wa-auth/`
   - `state.json`
   - `jobs/`

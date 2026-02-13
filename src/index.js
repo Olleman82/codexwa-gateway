@@ -23,7 +23,7 @@ const APP_NAME = "codexwa";
 const nowIso = () => new Date().toISOString();
 
 const CONFIG = {
-  dataDir: process.env.CODEXWA_DATA_DIR || "/var/lib/codexwa",
+  dataDir: process.env.CODEXWA_DATA_DIR || path.join(process.cwd(), "data"),
   workdir: process.env.CODEXWA_WORKDIR || os.homedir(),
   timeoutSec: parseInt(process.env.CODEXWA_JOB_TIMEOUT_SECONDS || "1200", 10),
   sendProgress: String(process.env.CODEXWA_SEND_PROGRESS || "false").toLowerCase() === "true",
