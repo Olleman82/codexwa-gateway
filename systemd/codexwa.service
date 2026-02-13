@@ -1,0 +1,22 @@
+[Unit]
+Description=CodexWA Gateway (WhatsApp -> Codex CLI)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=codexwa
+Group=codexwa
+WorkingDirectory=/opt/codexwa
+EnvironmentFile=/opt/codexwa/.env
+ExecStart=/usr/bin/env node /opt/codexwa/src/index.js
+Restart=always
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=read-only
+ReadWritePaths=/opt/codexwa /var/lib/codexwa
+
+[Install]
+WantedBy=multi-user.target
